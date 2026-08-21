@@ -1,0 +1,7 @@
+interface:
+  display_name: "simplifier"
+  short_description: "Find evidence-backed code simplifications"
+  default_prompt: "Use $simplifier to investigate this branch for meaningful code simplification opportunities."
+
+policy:
+  allow_implicit_invocation: false
